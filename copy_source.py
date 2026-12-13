@@ -9,13 +9,21 @@ PROJECT = Path(__file__).resolve().parent
 SOURCE = PROJECT.parent/'GTA4RadioSource'
 
 def selected(rel):
-    s='/'+rel.as_posix().lower()
-    if rel.suffix.lower() == '.rpf':
-        return '/pc/audio/sfx/' in s and rel.name.lower().startswith('radio_')
-    return (s=='/gtaiv.exe' or s.endswith('.bat') or '/_radio/' in s or '/audio/config/' in s
-            or s.endswith('.gxt') or ('radio' in rel.name.lower() and rel.suffix.lower() in ('.xml','.dat'))
-            or rel.name.lower() in ('setup2.xml','content.dat','e1_list.txt','e2_list.txt')
-            or (rel.suffix.lower()=='.xml' and 'audio' in rel.name.lower()))
+    path = rel.as_posix().lower()
+    name = rel.name.lower()
+    if name.startswith('.'):
+        return False
+    if name.endswith('.rpf'):
+        return '/pc/audio/sfx/' in '/' + path and name.startswith('radio_')
+    if len(rel.parts) == 1:
+        return name == 'gtaiv.exe' or name.endswith('.bat')
+    if name.endswith('.gxt'):
+        return True
+    if '/audio/config/' in '/' + path:
+        return name in {'game.dat16', 'sounds.dat15'} or '_radio_' in name
+    return (name in {'radiohud.dat', 'radiologo.dat', 'setup2.xml'}
+            or name.endswith('.xml') and ('radio' in name or '_audio' in name))
+
 
 def copy(src, keep_existing=False):
     root = Path(src).resolve(strict=True)

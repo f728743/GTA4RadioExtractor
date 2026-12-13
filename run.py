@@ -6,6 +6,7 @@ import os
 import re
 import struct
 from pathlib import Path
+from progress import progress
 from aes import AES
 from constants import KEY_OFFSETS, KEY_SHA1S
 from copy_source import PROJECT, SOURCE, selected
@@ -160,31 +161,33 @@ def main():
     catalog={}
     unknown={}
     resolved={}
-    for k,file in sorted(files.items()):
-        if k.endswith('.gxt'):
-            save(OUT/'texts'/(k+'.json'),texts(file))
-        elif k.endswith('.rpf'):
-            rows=archive(file,cipher,names)
-            for row in rows:
-                for key, name in [(row['hash'], names.get(int(row['hash'],16)))] + [(s['hash'],s['name']) for s in row['streams']]:
-                    if name:
-                        resolved[key]=name
-                    else:
-                        unknown.setdefault(key,set()).add(k)
-                base_name = re.sub(r'[^\w.-]+', '_', row['name'].split('/')[-1])
-                target = OUT/'audio'/k/f"{row['entry']:04d}_{base_name}.ivaud"
-                target.parent.mkdir(parents=True, exist_ok=True)
-                digest = row['sha256']
-                bank = OUT/'banks'/digest[:2]/(digest+'.ivaud')
-                if not target.exists() or not target.samefile(bank):
-                    pending = target.with_suffix('.link')
-                    pending.unlink(missing_ok=True)
-                    os.link(bank,pending)
-                    pending.replace(target)
-                row['file'] = target.relative_to(OUT).as_posix()
-            save(OUT/'archives'/(k+'.json'),rows)
-            catalog[k]=len(rows)
-            print(k,len(rows),flush=True)
+    inputs = sorted((k, f) for k, f in files.items() if k.endswith(('.rpf', '.gxt')))
+    with progress("Извлечение базы", len(inputs)) as show:
+        for count, (k, file) in enumerate(inputs, 1):
+            if k.endswith('.gxt'):
+                save(OUT/'texts'/(k+'.json'),texts(file))
+            elif k.endswith('.rpf'):
+                rows=archive(file,cipher,names)
+                for row in rows:
+                    for key, name in [(row['hash'], names.get(int(row['hash'],16)))] + [(s['hash'],s['name']) for s in row['streams']]:
+                        if name:
+                            resolved[key]=name
+                        else:
+                            unknown.setdefault(key,set()).add(k)
+                    base_name = re.sub(r'[^\w.-]+', '_', row['name'].split('/')[-1])
+                    target = OUT/'audio'/k/f"{row['entry']:04d}_{base_name}.ivaud"
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    digest = row['sha256']
+                    bank = OUT/'banks'/digest[:2]/(digest+'.ivaud')
+                    if not target.exists() or not target.samefile(bank):
+                        pending = target.with_suffix('.link')
+                        pending.unlink(missing_ok=True)
+                        os.link(bank,pending)
+                        pending.replace(target)
+                    row['file'] = target.relative_to(OUT).as_posix()
+                save(OUT/'archives'/(k+'.json'),rows)
+                catalog[k]=len(rows)
+            show(count)
     save(OUT/'names.json',dict(sorted(resolved.items())))
     save(OUT/'unknown.json',{key:sorted(paths) for key,paths in sorted(unknown.items())})
     save(OUT/'catalog.json',catalog)
