@@ -5,7 +5,7 @@ import struct
 from pathlib import Path
 from copy_source import SOURCE
 from run import OUT, joaat
-from versions import categories
+from versions import categories, station_advert_categories
 
 
 def signature(row, stream):
@@ -74,10 +74,15 @@ def plan(archive_tracks):
             ]
             archives[dest] = src
             playlists[station] = members
+        adverts = {}
+        for station, groups in station_advert_categories(SOURCE/game, rules).items():
+            identifiers = {sound for group in groups for sound in rules[group]}
+            adverts[station] = [path for path in playlists['RADIO_ADVERTS']
+                               if 'RADIO_ADVERTS_' + Path(path).stem.upper() in identifiers]
         manifest[version] = dict(profile=bat,game=game,sounds=sounds,archives=archives,
-                                 categories=rules,stations=playlists,music=music)
+                                 categories=rules,stations=playlists,music=music,adverts=adverts)
     manifest['all'] = {}
-    for field in ('stations','music'):
+    for field in ('stations','music','adverts'):
         old = manifest['old'][field]
         new = manifest['new'][field]
         manifest['all'][field] = {

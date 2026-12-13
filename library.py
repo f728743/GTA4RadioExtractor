@@ -24,15 +24,24 @@ def describe():
     templates = json.loads((PROJECT/'programmes.json').read_text())
     for station, template in templates.items():
         key = station.upper()
-        intros = [p for p in versions['all']['stations'][key] if banks[p] == 'INTRO']
-        for song in versions['all']['music'][key]:
-            linked = [p for p in intros if Path(p).stem.rsplit('_',1)[0].lower() == Path(song).stem.lower()]
-            if linked:
-                tracks[song]['linked'] = linked
+        for version in (versions['old'], versions['new']):
+            intros = {}
+            for path in version['stations'][key]:
+                if banks[path] == 'INTRO':
+                    title = Path(path).stem.rsplit('_', 1)[0].upper()
+                    intros.setdefault(title, []).append(path)
+            for song in version['music'][key]:
+                title = Path(song).stem.upper()
+                if (key, title) == ('RADIO_LIBERTY_ROCK', 'HEAVENANDHELL'):
+                    title = 'HEAVENHELL'
+                if title in intros:
+                    linked = tracks[song].get('linked', [])
+                    tracks[song]['linked'] = list(dict.fromkeys(linked + intros[title]))
         def make(edition):
             return playlist(template, station, edition, versions[edition], lists, tracks, banks)
         definition = dict(name=template['name'], kind='radio', playlist=make('all'))
-        if set(versions['old']['stations'][key]) != set(versions['new']['stations'][key]):
+        if any(set(versions['old'][field].get(key, [])) != set(versions['new'][field].get(key, []))
+               for field in ('stations', 'music', 'adverts')):
             definition.update(defaultLabel='Все вместе', options={'Старая':make('old'), 'Новая':make('new')})
         stations.append(definition)
     if not tracks:
