@@ -1,0 +1,3167 @@
+{
+ "radio_afro_beat": {
+  "name": "IF99 - International Funk",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_afro_beat_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_afro_beat_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_afro_beat_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_afro_beat_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_afro_beat_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_afro_beat_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_afro_beat_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_afro_beat_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_afro_beat_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_afro_beat_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_afro_beat_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_afro_beat_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_babylon": {
+  "name": "Tuff Gong Radio",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_babylon_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_babylon_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_babylon_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_babylon_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_babylon_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_babylon_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_babylon_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_babylon_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_babylon_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_babylon_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_babylon_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_babylon_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_classical_ambient": {
+  "name": "The Journey",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_classical_ambient_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_classical_ambient_track"
+     ],
+     "next": [
+      {
+       "to": "djsolo",
+       "probability": 0.333
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_classical_ambient_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_classical_ambient_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_classical_ambient_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_classical_ambient_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_classical_ambient_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_classical_ambient_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "radio_dance_rock": {
+  "name": "Radio Broker",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_dance_rock_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_dance_rock_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_dance_rock_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_dance_rock_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_dance_rock_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_dance_rock_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_dance_rock_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_dance_rock_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_dance_rock_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_dance_rock_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_dance_rock_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_dance_rock_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_fusion_fm": {
+  "name": "Fusion FM",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_fusion_fm_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_fusion_fm_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_fusion_fm_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_fusion_fm_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_fusion_fm_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_hardcore": {
+  "name": "Liberty City Hardcore",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_hardcore_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_hardcore_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_hardcore_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_hardcore_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_hardcore_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_hardcore_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_hardcore_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_hardcore_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_hardcore_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_hardcore_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_hardcore_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_hardcore_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_jazz_nation": {
+  "name": "Jazz Nation Radio 108.5",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_jazz_nation_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_jazz_nation_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_jazz_nation_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_jazz_nation_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_jazz_nation_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_k109_the_studio": {
+  "name": "K109 The Studio",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_k109_the_studio_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_k109_the_studio_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_k109_the_studio_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_k109_the_studio_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_k109_the_studio_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_liberty_rock": {
+  "name": "Liberty Rock Radio",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_liberty_rock_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_liberty_rock_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_liberty_rock_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_liberty_rock_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_liberty_rock_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_meditation": {
+  "name": "Self-Actualization FM",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_meditation_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_meditation_track"
+     ],
+     "next": [
+      {
+       "to": "djsolo",
+       "probability": 0.333
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_meditation_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_meditation_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_meditation_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_meditation_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_meditation_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_meditation_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_meditation_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "radio_san_juan_sounds": {
+  "name": "San Juan Sounds",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_san_juan_sounds_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_san_juan_sounds_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_san_juan_sounds_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_san_juan_sounds_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_san_juan_sounds_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_the_vibe": {
+  "name": "The Vibe 98.8",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_the_vibe_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_the_vibe_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_the_vibe_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_the_vibe_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_the_vibe_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_the_vibe_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_the_vibe_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_the_vibe_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_the_vibe_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_the_vibe_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_the_vibe_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_the_vibe_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_vcfm": {
+  "name": "Vice City FM",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_vcfm_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_vcfm_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_vcfm_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_vcfm_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_vcfm_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_vcfm_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_vcfm_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_vcfm_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_vcfm_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_vcfm_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_vcfm_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_vcfm_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_vladivostok": {
+  "name": "Vladivostok FM",
+  "graph": {
+   "first": [
+    {
+     "to": "ident"
+    }
+   ],
+   "fragments": {
+    "ident": {
+     "lists": [
+      "radio_vladivostok_id"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "music": {
+     "lists": [
+      "radio_vladivostok_track"
+     ],
+     "next": [
+      {
+       "to": "adverts",
+       "probability": 0.357
+      },
+      {
+       "to": "djsolo",
+       "probability": 0.286
+      },
+      {
+       "to": "news",
+       "probability": 0.1
+      },
+      {
+       "to": "weather",
+       "probability": 0.043
+      },
+      {
+       "to": "music"
+      }
+     ],
+     "overlays": [
+      {
+       "lists": [
+        "radio_vladivostok_intro"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "linked": true,
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_vladivostok_general"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667
+      },
+      {
+       "lists": [
+        "radio_vladivostok_time_morning"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        300,
+        720
+       ]
+      },
+      {
+       "lists": [
+        "radio_vladivostok_time_afternoon"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        721,
+        1020
+       ]
+      },
+      {
+       "lists": [
+        "radio_vladivostok_time_evening"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1080,
+        1260
+       ]
+      },
+      {
+       "lists": [
+        "radio_vladivostok_time_night"
+       ],
+       "positions": [
+        0.03,
+        0.97
+       ],
+       "probability": 0.667,
+       "minutes": [
+        1261,
+        240
+       ]
+      },
+      {
+       "lists": [
+        "radio_vladivostok_to_news"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "news"
+      },
+      {
+       "lists": [
+        "radio_vladivostok_to_weather"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "weather"
+      },
+      {
+       "lists": [
+        "radio_vladivostok_to_adverts"
+       ],
+       "positions": [
+        0.97
+       ],
+       "probability": 0.334,
+       "before": "adverts"
+      }
+     ]
+    },
+    "djsolo": {
+     "lists": [
+      "radio_vladivostok_mono_solo"
+     ],
+     "next": [
+      {
+       "to": "news",
+       "probability": 0.4
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "news": {
+     "lists": [
+      "news"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "weather": {
+     "lists": [
+      "weather"
+     ],
+     "next": [
+      {
+       "to": "ident",
+       "probability": 0.667
+      },
+      {
+       "to": "music"
+      }
+     ]
+    },
+    "adverts": {
+     "lists": [
+      "adverts"
+     ],
+     "next": [
+      {
+       "to": "music"
+      }
+     ],
+     "category": "advert"
+    }
+   }
+  }
+ },
+ "radio_beat_95": {
+  "name": "The Beat 102.7",
+  "graph": {
+   "first": [
+    {
+     "to": "01"
+    }
+   ],
+   "fragments": {
+    "01": {
+     "next": [
+      {
+       "to": "01"
+      }
+     ],
+     "lists": [
+      "radio_beat_95_song_beat"
+     ]
+    }
+   }
+  }
+ },
+ "radio_bobby_konders": {
+  "name": "Massive B Soundsystem 96.9",
+  "graph": {
+   "first": [
+    {
+     "to": "01"
+    }
+   ],
+   "fragments": {
+    "01": {
+     "next": [
+      {
+       "to": "01"
+      }
+     ],
+     "lists": [
+      "radio_bobby_konders_song_massiveb_mix"
+     ]
+    }
+   }
+  }
+ },
+ "radio_dance_mix": {
+  "name": "Electro-Choc",
+  "graph": {
+   "first": [
+    {
+     "to": "01"
+    }
+   ],
+   "fragments": {
+    "01": {
+     "next": [
+      {
+       "to": "01"
+      }
+     ],
+     "lists": [
+      "radio_dance_mix_song_fk"
+     ]
+    }
+   }
+  }
+ },
+ "radio_ny_classics": {
+  "name": "The Classics 104.1",
+  "graph": {
+   "first": [
+    {
+     "to": "01"
+    }
+   ],
+   "fragments": {
+    "01": {
+     "next": [
+      {
+       "to": "01"
+      }
+     ],
+     "lists": [
+      "radio_ny_classics_song_classics_mix"
+     ]
+    }
+   }
+  }
+ },
+ "radio_ramjamfm": {
+  "name": "RamJam FM",
+  "graph": {
+   "first": [
+    {
+     "to": "01"
+    }
+   ],
+   "fragments": {
+    "01": {
+     "next": [
+      {
+       "to": "01"
+      }
+     ],
+     "lists": [
+      "radio_ramjamfm_song_ramjam_mix"
+     ]
+    }
+   }
+  }
+ },
+ "radio_lazlow": {
+  "name": "Integrity 2.0",
+  "graph": {
+   "first": [
+    {
+     "to": "ident_01"
+    }
+   ],
+   "fragments": {
+    "ident_01": {
+     "lists": [
+      "radio_lazlow_id"
+     ],
+     "next": [
+      {
+       "to": "music_01"
+      }
+     ]
+    },
+    "music_01": {
+     "next": [
+      {
+       "to": "ident_02"
+      }
+     ],
+     "lists": [
+      "radio_lazlow_song_integrity_01"
+     ]
+    },
+    "ident_02": {
+     "lists": [
+      "radio_lazlow_id"
+     ],
+     "next": [
+      {
+       "to": "music_02"
+      }
+     ]
+    },
+    "music_02": {
+     "next": [
+      {
+       "to": "ident_03"
+      }
+     ],
+     "lists": [
+      "radio_lazlow_song_integrity_02"
+     ]
+    },
+    "ident_03": {
+     "lists": [
+      "radio_lazlow_id"
+     ],
+     "next": [
+      {
+       "to": "music_03"
+      }
+     ]
+    },
+    "music_03": {
+     "next": [
+      {
+       "to": "ident_04"
+      }
+     ],
+     "lists": [
+      "radio_lazlow_song_integrity_03"
+     ]
+    },
+    "ident_04": {
+     "lists": [
+      "radio_lazlow_id"
+     ],
+     "next": [
+      {
+       "to": "music_04"
+      }
+     ]
+    },
+    "music_04": {
+     "next": [
+      {
+       "to": "ident_01"
+      }
+     ],
+     "lists": [
+      "radio_lazlow_song_integrity_04"
+     ]
+    }
+   }
+  }
+ },
+ "radio_plr": {
+  "name": "Public Liberty Radio",
+  "graph": {
+   "first": [
+    {
+     "to": "ident_01"
+    }
+   ],
+   "fragments": {
+    "ident_01": {
+     "lists": [
+      "radio_plr_id"
+     ],
+     "next": [
+      {
+       "to": "music_01"
+      }
+     ]
+    },
+    "music_01": {
+     "next": [
+      {
+       "to": "ident_02"
+      }
+     ],
+     "lists": [
+      "radio_plr_song_intellagenda"
+     ]
+    },
+    "ident_02": {
+     "lists": [
+      "radio_plr_id"
+     ],
+     "next": [
+      {
+       "to": "music_02"
+      }
+     ]
+    },
+    "music_02": {
+     "next": [
+      {
+       "to": "ident_03"
+      }
+     ],
+     "lists": [
+      "radio_plr_song_the_seance"
+     ]
+    },
+    "ident_03": {
+     "lists": [
+      "radio_plr_id"
+     ],
+     "next": [
+      {
+       "to": "music_03"
+      }
+     ]
+    },
+    "music_03": {
+     "next": [
+      {
+       "to": "ident_01"
+      }
+     ],
+     "lists": [
+      "radio_plr_song_pacemaker"
+     ]
+    }
+   }
+  }
+ },
+ "radio_wktt": {
+  "name": "WKTT Radio",
+  "graph": {
+   "first": [
+    {
+     "to": "ident_01"
+    }
+   ],
+   "fragments": {
+    "ident_01": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_01"
+      }
+     ]
+    },
+    "music_01": {
+     "next": [
+      {
+       "to": "ident_02"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_1_unjust_1"
+     ]
+    },
+    "ident_02": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_02"
+      }
+     ]
+    },
+    "music_02": {
+     "next": [
+      {
+       "to": "ident_03"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_2_fizz_1"
+     ]
+    },
+    "ident_03": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_03"
+      }
+     ]
+    },
+    "music_03": {
+     "next": [
+      {
+       "to": "ident_04"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_3_conservative_1"
+     ]
+    },
+    "ident_04": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_04"
+      }
+     ]
+    },
+    "music_04": {
+     "next": [
+      {
+       "to": "ident_05"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_4_unjust_2"
+     ]
+    },
+    "ident_05": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_05"
+      }
+     ]
+    },
+    "music_05": {
+     "next": [
+      {
+       "to": "ident_01"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_5_fizz_2"
+     ]
+    },
+    "ident_06": {
+     "lists": [
+      "radio_wktt_id"
+     ],
+     "next": [
+      {
+       "to": "music_06"
+      }
+     ]
+    },
+    "music_06": {
+     "next": [
+      {
+       "to": "ident_01"
+      }
+     ],
+     "lists": [
+      "radio_wktt_song_6_conservative_3"
+     ]
+    }
+   }
+  }
+ }
+}
