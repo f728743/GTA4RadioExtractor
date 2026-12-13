@@ -4,6 +4,7 @@ import json
 import sys
 from pathlib import Path
 
+from station_metadata import add_station_metadata
 from convert import DEST, export_tracks
 from run import save, PROJECT
 from programme import playlist
@@ -44,6 +45,7 @@ def describe():
                for field in ('stations', 'music', 'adverts')):
             definition.update(defaultLabel='Все вместе', options={'Старая':make('old'), 'Новая':make('new')})
         stations.append(definition)
+    add_station_metadata(stations, DEST)
     if not tracks:
         raise ValueError('Сначала запустите 2 Build M4A.command')
     save(DEST/'rpf_radio.json', dict(version=1, title='Grand Theft Auto IV',

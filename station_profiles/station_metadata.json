@@ -1,0 +1,186 @@
+{
+  "language": "en",
+  "sources": [
+    "https://www.grandtheftwiki.com/Radio_Stations_in_GTA_IV",
+    "https://www.gtabase.com/grand-theft-auto-iv/radio-stations/",
+    "https://thegta.wiki/wiki/electro-choc/",
+    "https://thegta.wiki/wiki/fusion-fm/",
+    "https://thegta.wiki/wiki/international-funk-99/",
+    "https://thegta.wiki/wiki/k109-the-studio/",
+    "https://thegta.wiki/wiki/liberty-city-hardcore/",
+    "https://thegta.wiki/wiki/liberty-rock-radio/",
+    "https://thegta.wiki/wiki/public-liberty-radio/",
+    "https://thegta.wiki/wiki/radio-broker/",
+    "https://thegta.wiki/wiki/san-juan-sounds/",
+    "https://thegta.wiki/wiki/the-journey/",
+    "https://thegta.wiki/wiki/tuff-gong-radio/",
+    "https://thegta.wiki/wiki/vladivostok-fm/",
+    "https://thegta.wiki/wiki/wktt-talk-radio/"
+  ],
+  "artworkSources": {
+    "logos/": "Existing station artwork in GTA Radio Data"
+  },
+  "stations": {
+    "IF99 - International Funk": {
+      "genre": "Funk and afrobeat",
+      "host": "Femi Kuti",
+      "frequency": "99.0 FM",
+      "description": "Femi Kuti pairs West African horn sections with American funk on Liberty City's IF99.",
+      "logo": "logos/radio_afro_beat.png"
+    },
+    "Tuff Gong Radio": {
+      "genre": "Reggae and dub",
+      "host": "Carl Bradshaw",
+      "frequency": "105.5 FM",
+      "description": "Roots reggae and dub share the dial with the music of the Marley family.",
+      "logo": "logos/radio_babylon.png"
+    },
+    "The Beat 102.7": {
+      "genre": "Contemporary Hip-Hop",
+      "host": "DJ Mister Cee, DJ Green Lantern, Funkmaster Flex and Statik Selektah",
+      "frequency": "102.7 FM",
+      "description": "Mister Cee and Green Lantern bring New York rap to Liberty City. The Episodes add sets by Funkmaster Flex and Statik Selektah.",
+      "logo": "logos/radio_beat_95.png"
+    },
+    "Massive B Soundsystem 96.9": {
+      "genre": "Dancehall",
+      "host": "Bobby Konders",
+      "frequency": "96.9 FM",
+      "description": "Bobby Konders brings the sound of a Jamaican dancehall sound system to Liberty City.",
+      "logo": "logos/radio_bobby_konders.png"
+    },
+    "The Journey": {
+      "genre": "Ambient",
+      "host": "Fruit Computer",
+      "frequency": "88.0 FM",
+      "description": "A computer voice introduces slow-moving electronic pieces by artists such as Tangerine Dream and Aphex Twin.",
+      "logo": "logos/radio_classical_ambient.png"
+    },
+    "Electro-Choc": {
+      "genre": "Electro-House",
+      "host": "François K and Crookers",
+      "frequency": "100.7 FM",
+      "description": "François K mixes electronic club tracks. Crookers take over the decks in The Ballad of Gay Tony.",
+      "logo": "logos/radio_dance_mix.png"
+    },
+    "Radio Broker": {
+      "genre": "Contemporary alternative, indie and electronic rock",
+      "host": "Juliette Lewis",
+      "frequency": "89.7 FM",
+      "description": "Juliette Lewis plays guitar-driven indie and electronic rock for Liberty City's alternative scene.",
+      "logo": "logos/radio_dance_rock.png"
+    },
+    "Fusion FM": {
+      "genre": "Jazz fusion and jazz-funk",
+      "host": "Roy Ayers",
+      "frequency": "95.8 FM",
+      "description": "Vibraphonist Roy Ayers follows the groove between jazz improvisation and funk.",
+      "logo": "logos/radio_fusion_fm.png"
+    },
+    "Liberty City Hardcore": {
+      "genre": "Hardcore punk and extreme metal",
+      "host": "Jimmy Gestapo and Max Cavalera",
+      "frequency": "96.8 FM",
+      "description": "Jimmy Gestapo plays New York hardcore. Max Cavalera brings death metal to the Episodes.",
+      "logo": "logos/radio_hardcore.png"
+    },
+    "Jazz Nation Radio 108.5": {
+      "genre": "Classic jazz",
+      "host": "Roy Haynes",
+      "frequency": "108.5 FM",
+      "description": "Drummer Roy Haynes introduces jazz recordings by instrumentalists including John Coltrane and Sonny Rollins.",
+      "logo": "logos/radio_jazz_nation.png"
+    },
+    "K109 The Studio": {
+      "genre": "Disco",
+      "host": "Karl Lagerfeld",
+      "frequency": "109.0 FM",
+      "description": "Karl Lagerfeld takes listeners onto the disco floor with extended grooves and orchestral arrangements.",
+      "logo": "logos/radio_k109_the_studio.png"
+    },
+    "Integrity 2.0": {
+      "genre": "Talk Radio",
+      "host": "Lazlow Jones",
+      "frequency": null,
+      "description": "Lazlow takes his microphone onto the streets of Liberty City to interview the people he meets.",
+      "logo": "logos/radio_lazlow.png"
+    },
+    "Liberty Rock Radio": {
+      "genre": "Classic rock and alternative rock",
+      "host": "Iggy Pop",
+      "frequency": "97.8 FM",
+      "description": "Iggy Pop spins guitar anthems and deep cuts from the classic rock era.",
+      "logo": "logos/radio_liberty_rock.png"
+    },
+    "Self-Actualization FM": {
+      "genre": "Ambient",
+      "host": "Audrey",
+      "frequency": null,
+      "description": "Audrey guides listeners through ambient and downtempo music on this Episodes from Liberty City station.",
+      "logo": "logos/radio_meditation.png"
+    },
+    "The Classics 104.1": {
+      "genre": "Classic Hip-Hop",
+      "host": "DJ Premier",
+      "frequency": "104.1 FM",
+      "description": "DJ Premier mixes East Coast hip-hop records from the 1980s and 1990s.",
+      "logo": "logos/radio_ny_classics.png"
+    },
+    "Public Liberty Radio": {
+      "genre": "Talk Radio",
+      "host": "Mike Riley, Beatrix Fontaine and Ryan McFallon",
+      "frequency": "92.4 FM",
+      "description": "Liberty City's public talk station airs The Séance, Pacemaker and Intelligent Agenda.",
+      "logo": "logos/radio_plr.png"
+    },
+    "RamJam FM": {
+      "genre": "Reggae",
+      "host": "David Rodigan",
+      "frequency": null,
+      "description": "David Rodigan selects roots reggae, dub and dancehall for the Episodes from Liberty City dial.",
+      "logo": "logos/radio_ramjamfm.png"
+    },
+    "San Juan Sounds": {
+      "genre": "Reggaeton, Latin Hip-Hop, Merengue and Bachata",
+      "host": "Daddy Yankee and Henry Santos",
+      "frequency": "92.9 FM",
+      "description": "Daddy Yankee spins reggaeton. The Ballad of Gay Tony adds a Latin dance set hosted by Henry Santos.",
+      "logo": "logos/radio_san_juan_sounds.png"
+    },
+    "The Vibe 98.8": {
+      "genre": "Soul and R&B",
+      "host": "Vaughn Harper",
+      "frequency": "98.8 FM",
+      "description": "Vaughn Harper presents a late-night blend of slow jams, soul and contemporary R&B.",
+      "logo": "logos/radio_the_vibe.png"
+    },
+    "Vice City FM": {
+      "genre": "'80s Pop",
+      "host": "Fernando Martinez",
+      "frequency": null,
+      "description": "Fernando Martinez returns to the microphone with a selection of 1980s pop for Liberty City.",
+      "logo": "logos/radio_vcfm.png"
+    },
+    "Vladivostok FM": {
+      "genre": "Eastern European music and dance music",
+      "host": "Ruslana and DJ Paul",
+      "frequency": "104.6 FM (GTA IV & TLAD)",
+      "description": "Ruslana introduces Eastern European hits. In The Ballad of Gay Tony, DJ Paul moves the broadcast onto the dance floor.",
+      "logo": "logos/radio_vladivostok.png"
+    },
+    "WKTT Radio": {
+      "genre": "Talk Radio",
+      "host": "Richard Bastion, Judge Grady and other show hosts",
+      "frequency": "1066 AM",
+      "description": "Richard Bastion takes calls on a talk station that also airs courtroom and celebrity shows.",
+      "logo": "logos/radio_wktt.png"
+    },
+    "Independence FM": {
+      "genre": "User-selected music",
+      "host": "Gary Sheen",
+      "frequency": null,
+      "description": "Gary Sheen introduces the player's own music on the PC edition of GTA IV.",
+      "logo": "logos/radio_independence.png"
+    }
+  }
+}
