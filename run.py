@@ -8,7 +8,7 @@ import struct
 from pathlib import Path
 from aes import AES
 from constants import KEY_OFFSETS, KEY_SHA1S
-from copy_source import PROJECT, SOURCE
+from copy_source import PROJECT, SOURCE, selected
 
 OUT = PROJECT/'data/Extracted'
 REF = Path('/Users/comrade/Developer/GTA Radio Data/convert_gta4_audio/result')
@@ -122,13 +122,15 @@ def texts(file):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--partial',action='store_true',help='Extract available archives and report incomplete profiles')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--partial', action='store_true', help='Extract available archives (default)')
+    mode.add_argument('--strict', action='store_true', help='Require every source referenced by station switches')
     args=parser.parse_args()
     exe=(SOURCE/'GTAIV.exe').read_bytes()
     key=next(exe[o:o+32] for v,o in KEY_OFFSETS.items() if hashlib.sha1(exe[o:o+32]).hexdigest().upper()==KEY_SHA1S[v])
     cipher=AES.new(key,AES.MODE_ECB)
     names=dictionary()
-    files={p.relative_to(SOURCE).as_posix().lower():p for p in SOURCE.rglob('*') if p.is_file()}
+    files={p.relative_to(SOURCE).as_posix().lower():p for p in SOURCE.rglob('*') if p.is_file() and selected(p.relative_to(SOURCE))}
     base={k:k for k in files if not k.startswith('_radio/') and not k.endswith(('.exe','.bat','.partial'))}
     profiles={}
     missing={}
@@ -138,14 +140,21 @@ def main():
             match=re.fullmatch(r'copy "([^"]+)" "([^"]+)"',line.strip(),re.I)
             if match:
                 src,dst=(p.replace('\\','/').lower() for p in match.groups())
+                if not selected(Path(src)):
+                    continue
                 if src not in files:
                     missing.setdefault(bat.stem,[]).append(src)
+                    active.pop(dst, None)
+                    continue
                 active[dst]=src
             elif line.lower().startswith('del '):
                 active.pop(line[4:].strip().strip('"').replace('\\','/').lower(),None)
         profiles[bat.stem]=active
     save(OUT/'missing.json',missing)
-    if missing and not args.partial:
+    if missing:
+        count = len({path for paths in missing.values() for path in paths})
+        print(f"Missing {count} switch sources. See {OUT / 'missing.json'}", flush=True)
+    if missing and args.strict:
         raise FileNotFoundError('Incomplete radio source. See '+str(OUT/'missing.json'))
     save(OUT/'profiles.json',profiles)
     catalog={}

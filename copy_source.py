@@ -10,9 +10,10 @@ SOURCE = PROJECT.parent/'GTA4RadioSource'
 
 def selected(rel):
     s='/'+rel.as_posix().lower()
+    if rel.suffix.lower() == '.rpf':
+        return '/pc/audio/sfx/' in s and rel.name.lower().startswith('radio_')
     return (s=='/gtaiv.exe' or s.endswith('.bat') or '/_radio/' in s or '/audio/config/' in s
             or s.endswith('.gxt') or ('radio' in rel.name.lower() and rel.suffix.lower() in ('.xml','.dat'))
-            or ('/audio/sfx/' in s and (rel.name.lower().startswith(('radio_', 'ep1_', 'ep2_')) or rel.name.lower()=='loading.rpf'))
             or rel.name.lower() in ('setup2.xml','content.dat','e1_list.txt','e2_list.txt')
             or (rel.suffix.lower()=='.xml' and 'audio' in rel.name.lower()))
 
